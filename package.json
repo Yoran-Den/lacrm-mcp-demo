@@ -1,0 +1,52 @@
+{
+  "author": "Den (https://github.com/Yoran-Den)",
+  "bin": {
+    "lacrm-mcp-demo": "dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.23.0"
+  },
+  "description": "Unofficial read-only MCP server proof of concept for Less Annoying CRM \u2014 lets Claude/Cursor answer questions about your contacts, notes, tasks and pipelines, read-only functions only, key stays local",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.5.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "homepage": "https://github.com/Yoran-Den/lacrm-mcp-demo#readme",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "less-annoying-crm",
+    "lacrm",
+    "crm",
+    "claude",
+    "chatgpt",
+    "cursor",
+    "read-only"
+  ],
+  "license": "MIT",
+  "main": "dist/index.js",
+  "name": "lacrm-mcp-demo",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Yoran-Den/lacrm-mcp-demo.git"
+  },
+  "scripts": {
+    "build": "tsc",
+    "demo": "tsx scripts/demo.ts",
+    "start": "node dist/index.js",
+    "start:mock": "LACRM_MOCK=1 node dist/index.js",
+    "test": "tsx --test test/*.test.ts"
+  },
+  "type": "module",
+  "version": "0.1.0"
+}
